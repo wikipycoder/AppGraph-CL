@@ -1,0 +1,6 @@
+Method,All-seen F1,Avg accuracy,BWT,Forgetting,T0 retention
+Naive fine-tuning (lower bound),0.0139 ± 0.0008,0.1562 ± 0.0013,-0.8555 ± 0.0039,0.8555 ± 0.0039,0.0000 ± 0.0000
+EWC only (lam 1e4),0.0170 ± 0.0013,0.1565 ± 0.0038,-0.8239 ± 0.0032,0.8239 ± 0.0032,0.0000 ± 0.0000
+Rehearsal only (index buffer),0.3108 ± 0.0066,0.4669 ± 0.0031,-0.4756 ± 0.0061,0.4756 ± 0.0061,0.4470 ± 0.0208
+EWC + rehearsal (proposed),0.4011 ± 0.0123,0.5751 ± 0.0214,-0.3067 ± 0.0230,0.3067 ± 0.0230,0.5998 ± 0.0192
+Joint training (upper bound),0.6657 ± 0.0028,-,-,-,-
