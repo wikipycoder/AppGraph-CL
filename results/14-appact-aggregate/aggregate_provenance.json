@@ -1,0 +1,29 @@
+{
+  "runs_csv": "/kaggle/input/datasets/abdulwaqar123/appgraph-13-appact-results/results/appact_bench_runs.csv",
+  "cache_npz": "/kaggle/input/datasets/abdulwaqar123/appgraph-12-appact-cache/appact_graph_cache.npz",
+  "n_cms": 10,
+  "classes": [
+    "Crunchyroll",
+    "Discord",
+    "GotoMeeting",
+    "JitsiMeet",
+    "Line",
+    "Meet",
+    "Messenger",
+    "Omlet",
+    "Signal",
+    "Skype",
+    "Slack",
+    "Teams",
+    "Telegram",
+    "Trueconf",
+    "Twitch",
+    "Webex",
+    "WhatsApp",
+    "Zoom"
+  ],
+  "app_names_key": [
+    "flow_names",
+    "app_names"
+  ]
+}
