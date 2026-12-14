@@ -20,7 +20,7 @@ All experiments were run on Kaggle (NVIDIA T4 x2, PyTorch and PyTorch Geometric)
 
 | Notebook | Purpose | Main thesis output |
 |---|---|---|
-| `00-profiling` | Class distribution of MIRAGE-2019 | Table 3.1 |
+| `00-profiling` | Class distribution of MIRAGE-2019 | Table 3.2 |
 | `02-graph-builder` | Biflow filtering, split and session graph construction | Tables 3.3 and 3.5 |
 | `03-baseline` | Flat baselines (LightGBM, MLP) and graph encoder arms A, B and C | Table 4.1 |
 | `04-side-features` | Flow-level (24) and Application-layer (48) side features | Tables 3.8 and 3.9 |
