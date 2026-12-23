@@ -11,7 +11,7 @@ Supervisor: Prof. Dr. Ali Asghar Manjotho. Co-supervisor: Dr. Asif Ali Wagan.
 
 AppGraph-CL represents each encrypted biflow as a directed graph over its first 32 packets, encodes it with a dual-pathway encoder (GATv2 local attention and global self-attention combined by a learned per-channel gate), fuses flow-level and TLS handshake features at the classification head, and learns new applications class-incrementally with Elastic Weight Consolidation plus a bounded rehearsal buffer.
 
-* `notebooks/` holds every notebook that produced a result reported in the thesis, exported from Kaggle with their outputs. They can be read on GitHub without running anything.
+* `notebooks/` holds every notebook that produced a result reported in the thesis, exported from Kaggle with their outputs. They can be read on GitHub without running anything. Notebooks 26 and 27 are an exception: they were run for a follow-up paper and are not part of the thesis (see below).
 * `results/` holds the CSV (and JSON) files written by each notebook, in one folder per notebook.
 
 All experiments were run on Kaggle (NVIDIA T4 x2, PyTorch and PyTorch Geometric). The main MIRAGE-2019 experiments use seeds 42, 43 and 44; the notebooks ending in `seeds-45-46` add two further seeds.
@@ -39,6 +39,17 @@ All experiments were run on Kaggle (NVIDIA T4 x2, PyTorch and PyTorch Geometric)
 | `12-appact`, `13-appact-bench`, `14-appact-aggregate` | MIRAGE-AppAct-2024 cache, benchmark and aggregation | Table 4.13, Section 4.8 |
 | `15-preddump` | Prediction dump for the error analysis | Section 4.9, Table 4.14 |
 | `25-figures` | Figures of Chapters 3 and 4 | Figures |
+
+## Additional notebooks for the follow-up paper
+
+These two notebooks are not part of the thesis. They compare the graph encoder with sequence and flat models under the same data split and evaluation, for a paper in preparation.
+
+| Notebook | Purpose | Results |
+|---|---|---|
+| `26-sequence-baselines` | 1D-CNN, BiLSTM, Transformer, MLP and LightGBM, with and without the 72 side features | `results/26-sequence-baselines/` |
+| `27-sequence-cl` | 1D-CNN under the class-incremental protocol of `08-continual` (EWC plus rehearsal), with and without the side features | `results/27-sequence-cl/` |
+
+In these experiments the 1D-CNN reaches a higher macro-F1 than the graph encoder, both in joint training and in class-incremental learning.
 
 ## Data
 
